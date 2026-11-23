@@ -48,10 +48,16 @@
 !   g_ph [eV^2 cm^3]):
 !     Sigma^<_c(E) = g G^<_v(E-Eg), Sigma^>_c(E) = g G^>_v(E-Eg)
 !     Sigma^<_v(E) = g G^<_c(E+Eg), Sigma^>_v(E) = g G^>_c(E+Eg)
-!   The paper does not give the coupling constants, so g_ph is calibrated
-!   (scenario B) such that the photocurrent equals 3.37 mA/cm^2 (equivalent to
-!   an absorption of 0.5 % of the incident photon flux). The same g_ph is used
-!   in scenario C.
+!   This is the local approximation to the coherent-field coupling: spatial
+!   variations of the field are neglected and g_ph absorbs the optical
+!   prefactors and field intensity. [Aeberhard2019Nonequilibrium] uses the full
+!   formulation in [Aeberhard2014Quantumkinetic] which is spatially nonlocal,
+!   with a kernel proportional to A(r1) G_v(r1,r2) A*(r2);
+!   that nonlocal photon self-energy is not implemented in this test.
+!   The test in the paper does not give the coupling constants, so g_ph is
+!   calibrated (scenario B) such that the photocurrent equals 3.37 mA/cm^2
+!   (equivalent to an absorption of 0.5 % of the incident photon flux). The
+!   same g_ph is used in scenario C.
 !
 ! SPECTRAL CURRENT
 !   Due to the local scattering self-energies, the spectral current between
